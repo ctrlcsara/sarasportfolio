@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sara | Design and Fabrication Portfolio</title>
+<meta name="claude:search" content="Portfolio of Sara, a mechanical engineering student at UT Austin working on prosthetics, neurotech, robotics and biomedical materials. Sections for about, experience, selected work, project gallery and contact. Clean single-page layout with a headshot hero and sticky navigation.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E2F8EF;--alt:#CFF1E3;--ink:#111111;--muted:#3F4A45;--line:#B4E3D0;--accent:#B03A6A;--pink:#B03A6A;--pfill:#F2A9C4;--gfill:#F8C8DA;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141C18;--alt:#1C2823;--ink:#F6EEF2;--muted:#ABBBB1;--line:#2F3F36;--accent:#FFB3CF;--pink:#FFB3CF;--pfill:#8A4B63;--gfill:#5A3A49}}
+:root[data-theme="dark"]{--bg:#141C18;--alt:#1C2823;--ink:#F6EEF2;--muted:#ABBBB1;--line:#2F3F36;--accent:#FFB3CF;--pink:#FFB3CF;--pfill:#8A4B63;--gfill:#5A3A49}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Inter,system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:24px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:260px 1fr;gap:56px;align-items:center;padding:80px 0}
+.photo{width:260px;height:260px;border-radius:50%;background:var(--alt);border:6px solid var(--pfill);display:grid;place-items:center;color:var(--muted);font-size:14px;text-align:center}
+.role{color:var(--pink);font-weight:600;margin:0 0 8px}
+h1{font-size:clamp(44px,7vw,72px);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0 0 20px}
+.school{margin:0 0 20px;color:var(--muted);line-height:1.5}
+.school strong{color:var(--ink)}
+hr{border:0;border-top:5px solid var(--gfill);margin:0 0 20px;max-width:72px;border-radius:3px}
+.tag{font-weight:700;font-size:20px;margin:0 0 6px;line-height:1.35}
+.sub{color:var(--muted);margin:0;max-width:56ch}
+section{padding:72px 0}
+section.alt{background:var(--alt)}
+h2{font-size:32px;letter-spacing:-.02em;font-weight:800;margin:0 0 32px}
+.about p{max-width:68ch;margin:0}
+.job{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job time{color:var(--muted);font-size:15px}
+.job h3{margin:0 0 2px;font-size:19px}
+.job .org{color:var(--accent);font-weight:500;margin:0 0 8px}
+.job p{margin:0;color:var(--muted);max-width:60ch}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card .img,.gal div{background:var(--alt);display:grid;place-items:center;color:var(--muted);font-size:14px}
+section.alt .card .img{background:var(--gfill)}
+.card .img{aspect-ratio:16/10}
+.card .txt{padding:20px}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0 0 12px;color:var(--muted);font-size:16px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags span{font-size:13px;background:var(--gfill);border-radius:99px;padding:2px 12px;color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.gal div{aspect-ratio:1;border-radius:12px;border:1px solid var(--line)}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.btn{padding:12px 22px;border-radius:99px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.main{background:var(--gfill);border-color:var(--gfill);color:var(--ink)}
+.btn:hover{border-color:var(--pfill);background:var(--pfill);color:var(--ink)}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:32px;padding:48px 0}.photo{width:180px;height:180px}.job{grid-template-columns:1fr;gap:4px}nav{gap:14px}.bar .wrap{height:auto;padding:12px 24px}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap"><a class="logo" href="#top">Sara</a>
+<nav aria-label="Sections"><a href="#experience">Experience</a><a href="#work">Selected Work</a><a href="#gallery">Project Gallery</a><a href="#contact">Contact Me</a></nav></div></div>
+
+<main id="top">
+<div class="wrap hero">
+  <div class="photo" role="img" aria-label="Headshot placeholder">Your headshot<br>goes here</div>
+  <div>
+    <p class="role">Product Design &amp; Fabrication</p>
+    <h1>Sara</h1>
+    <p class="school"><strong>The University of Texas at Austin</strong><br>B.S. Mechanical Engineering<br>May 2029</p>
+    <hr>
+    <p class="tag">Design at the intersection of engineering and the human body.</p>
+    <p class="sub">Taking ideas from sketch to prototype to test, with a focus on prosthetics, neurotech, and robotics.</p>
+  </div>
+</div>
+
+<section class="alt about" id="about"><div class="wrap">
+  <h2>About Me</h2>
+  <p>I’m a mechanical engineering student at UT Austin who likes building things that work with people. I’m drawn to prosthetics and neurotech, and I spend a lot of time in CAD and in the makerspace turning models into parts I can hold. That’s taken me from battlebot design to hydrogel research to running equipment and projects at Texas Inventionworks. I model in SolidWorks, Onshape, Fusion, and Inventor, and I’m looking for internships in medical devices and prosthetics.</p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="job"><time>Add dates</time><div><h3>Student Staff, DFAB and Design Operations</h3><p class="org">Texas Inventionworks, UT Austin</p><p>Maintain digital fabrication equipment and specialty printers, support students making parts, and build out the space, including a photobooth stand.</p></div></div>
+  <div class="job"><time>Add dates</time><div><h3>Undergraduate Researcher</h3><p class="org">BioMATTER Lab, UT Austin</p><p>Biomedical research on hydrogels.</p></div></div>
+  <div class="job"><time>Add dates</time><div><h3>Member, Design</h3><p class="org">Longhorn Neurotech</p><p>Mechanical design for prosthetics and neurotech projects.</p></div></div>
+  <div class="job"><time>Add dates</time><div><h3>Team Member</h3><p class="org">Beetle Battlebot</p><p>Design and fabrication for a combat robot.</p></div></div>
+  <div class="job"><time>Add dates</time><div><h3>Peer Advisor</h3><p class="org">UT Austin</p><p>Present study skills workshops to first-year students in a FIG seminar.</p></div></div>
+</div></section>
+
+<section class="alt" id="work"><div class="wrap">
+  <h2>Selected Work</h2>
+  <div class="work">
+    <article class="card"><div class="img">Project photo</div><div class="txt"><h3>Prosthetics and neurotech</h3><p>Mechanical hardware for devices that interface with the body.</p><div class="tags"><span>CAD</span><span>3D printing</span><span>Prosthetics</span></div></div></article>
+    <article class="card"><div class="img">Project photo</div><div class="txt"><h3>Beetle battlebot</h3><p>A combat robot built around armor, drive, and weight limits.</p><div class="tags"><span>Robotics</span><span>Fabrication</span></div></div></article>
+    <article class="card"><div class="img">Project photo</div><div class="txt"><h3>Automatic matcha whisk</h3><p>A stand that slides the bowl under a motorized whisk.</p><div class="tags"><span>Mechanism</span><span>Electronics</span></div></div></article>
+  </div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <h2>Project Gallery</h2>
+  <div class="gal"><div>Photo</div><div>Photo</div><div>Photo</div><div>Photo</div><div>Photo</div><div>Photo</div></div>
+</div></section>
+
+<section class="alt" id="contact"><div class="wrap">
+  <h2>Contact Me</h2>
+  <div class="links"><a class="btn main" href="mailto:your.name@utexas.edu">Email</a><a class="btn" href="#contact">LinkedIn</a><a class="btn" href="#contact">Resume (PDF)</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© Sara</div></footer>
+</body>
+</html>
